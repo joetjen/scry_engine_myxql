@@ -43,12 +43,12 @@ defmodule Scry.Engine.Myxql.MixProject do
       # `Scry.Core.EngineBehaviour` and returns `Scry.Core.Query.t()`-
       # shaped data, so it's the real dependency, not test-only. Switch
       # to a `~> x.y` Hex requirement once scry_core is actually
-      # published (impl_spec.md's own dependency-versions convention).
+      # published.
       {:scry_core, path: "../scry_core"},
 
       # === DATABASE DRIVER ===
       # Named for the `myxql` driver, which backs both MySQL and
-      # MariaDB (impl_spec.md §6's own naming rationale).
+      # MariaDB.
       {:myxql, "~> 0.9"},
 
       # === CODE QUALITY & STATIC ANALYSIS ===

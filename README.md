@@ -3,8 +3,8 @@
 A real, kind-independent [`Scry.Core.EngineBehaviour`](https://github.com/joetjen/scry_core)
 implementation over MySQL/MariaDB, via the
 [`myxql`](https://hex.pm/packages/myxql) driver -- named for the
-driver itself, which backs both databases (impl_spec.md §2/§6's own
-naming rationale). A single authoritative `execute/3` compiles the
+driver itself, which backs both databases. A single authoritative
+`execute/3` compiles the
 *entire* flat query -- `WHERE`/`GROUP BY`/aggregates/`ORDER BY`/
 `DISTINCT`/`LIMIT`/`OFFSET`/projection -- into one native SQL
 statement, all or nothing: either the whole query is genuinely correct
@@ -12,8 +12,7 @@ as native SQL, or `execute/3` declines it with a clean `{:error,
 {:unsupported, detail}}` and no attempt is made.
 
 Source: <https://github.com/joetjen/scry_engine_myxql>. Specs live in
-the separate [`scry`](https://github.com/joetjen/scry) repository; the
-behaviour this implements lives in
+the separate `scry` repository; the behaviour this implements lives in
 [`scry_core`](https://github.com/joetjen/scry_core).
 
 ## Usage

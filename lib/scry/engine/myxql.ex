@@ -2,9 +2,9 @@ defmodule Scry.Engine.Myxql do
   @moduledoc """
   A real, kind-independent `Scry.Core.EngineBehaviour` implementation
   over MySQL/MariaDB, via the [`myxql`](https://hex.pm/packages/myxql)
-  driver -- named for the driver itself, which backs both (impl_spec.md
-  §2/§6's own naming rationale: the package name doesn't need to repeat
-  which specific storage product it's talking to, since one driver can
+  driver -- named for the driver itself, which backs both (its own
+  naming rationale: the package name doesn't need to repeat which
+  specific storage product it's talking to, since one driver can
   legitimately back more than one). `execute/3` compiles the *entire*
   flat query -- `WHERE`/`GROUP BY`/aggregates/`ORDER BY`/`DISTINCT`/
   `LIMIT`/`OFFSET`/projection -- into one native SQL statement via

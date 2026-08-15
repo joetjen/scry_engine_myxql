@@ -2,8 +2,8 @@ defmodule Scry.Engine.Myxql.Conn do
   @moduledoc """
   Wraps a `myxql` connection pid -- opened once via `open/1` and meant
   to be reused across many `Scry.Engine.Myxql.execute/3` calls,
-  matching the connection/config struct every real adapter exposes
-  (impl_spec.md §2). Like `Scry.Engine.Ch.Conn`, `myxql` is
+  matching the connection/config struct every real adapter exposes.
+  Like `Scry.Engine.Ch.Conn`, `myxql` is
   `DBConnection`-based -- `MyXQL.start_link/1` always starts a real,
   linked pool process, never a bare handle the way `exqlite`/`duckdbex`
   both are. `open/1` calls it unsupervised, the same posture an ad hoc
