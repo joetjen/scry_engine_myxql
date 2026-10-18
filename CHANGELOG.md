@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Licensed under the Apache License 2.0 (`Apache-2.0`); it was MIT.
+
 ### Added
 
 - Initial release: `Scry.Engine.Myxql` -- a real, kind-independent `Scry.Core.EngineBehaviour` implementation over MySQL/MariaDB via the `myxql` driver (named for the driver itself, which backs both databases). Modeled on `scry_engine_exqlite`/`scry_engine_duckdbex`/`scry_engine_ch`'s own single-authoritative-`execute/3` architecture, but every driver-specific claim was confirmed empirically against a real MySQL 8.4 server (a local Docker container) before being designed around.
